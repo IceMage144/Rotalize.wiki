@@ -1,5 +1,7 @@
 Uma vez na página inicial (login) do Rotalize: 
 
+* Rode o script generate_basic_places.sh para adicionar exemplos no banco de dados encontrado na pasta Modelagem. 
+
 * Clique em sign up para criar seu usuário. 
 
 * Escolha um nome, email e senha. 
